@@ -15,4 +15,17 @@ Create a html page. The page should contain paragraphs, headings, unordered list
 ![](https://github.com/Tvamshi13/CS5590-Special-Topics/blob/master/Documentation/Documentation%206.png)
 
 Website:
+![]https://github.com/Tvamshi13/CS5590-Special-Topics/blob/master/Documentation/Website%20page.png)
+
+YouTube:
+![]https://github.com/Tvamshi13/CS5590-Special-Topics/blob/master/Documentation/YouTube%20link.png)
+
+Add tiles and title change in google home page:
+
+![](https://github.com/Tvamshi13/CS5590-Special-Topics/blob/master/Documentation/CSS%20Tiles.png)
+
+![](https://github.com/Tvamshi13/CS5590-Special-Topics/blob/master/Documentation/Tiles.png)
+
+Google Homepage
+![](https://github.com/Tvamshi13/CS5590-Special-Topics/blob/master/Documentation/Google%20Homepage.png)
 
